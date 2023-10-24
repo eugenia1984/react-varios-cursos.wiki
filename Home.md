@@ -66,4 +66,8 @@ Introduction to React elements, Components, States in the Component Tree, Handli
   
 * Thanks a lot 🤓.
 
+---
 
+Seguime: [LinkedIn - maria-eugenia-costa](https://www.linkedin.com/in/maria-eugenia-costa/)
+
+---
